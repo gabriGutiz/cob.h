@@ -1,0 +1,11 @@
+cob
+cob.old
+cob.exe
+cob.exe.old
+cob.obj
+main
+main.old
+main.exe
+main.exe.old
+main.obj
+build/
